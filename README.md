@@ -1,17 +1,23 @@
 # Calculadora em Python
 
-O projeto é uma calculadora desenvolvida com a linguagem de programação Python. Onde dar para realizar algumas operações matemáticas.
+O projeto é uma calculadora desenvolvida com a linguagem de programação Python, onde é possível realizar algumas operações matemáticas.
 
 ## Sobre o projeto
 
-A ideia de fazer essa calculadora veio da necessidade de aprender a linguagem Python, creio que iniciando com alguns projetos mesmo que projetos relativamente "fáceis" faça com que eu me acostume mais com a linguagem, tipo uma dificuldade que eu passei era pq antes eu estava tendo contato com C++ por causa da escola (fiz uma calculadora lá também) ai quando vim para o Python vi umas diferenças tipo na hora de definir o tipo de variável que no C++ vinha antes da variavel agora no python é diferente pq você tem que definir depois, e também o fato de não utilizar { } nos if, else, elif, pq no Python vem o : depois da condição. A calculadora realmente não é um projeto de muita dificuldade mas em breve quero adicionar mais operações a ela e tentar criar uma interface para a calculadora ficar mais dinamica tipo como fiz com o meu projeto de <a href="https://github.com/Stenio-Moraes/validador_de_cpf">Cpf do Scratch</a> onde eu fiz uma estrutura usando html, css e js.
+A ideia de fazer essa calculadora veio da necessidade de aprender a linguagem Python. Creio que iniciar com alguns projetos, mesmo que sejam relativamente fáceis, faça com que eu me acostume mais com a linguagem.
+
+Uma das dificuldades que encontrei foi que antes estava tendo contato com C++ por causa da escola, onde também desenvolvi uma calculadora. Quando comecei a utilizar Python, percebi algumas diferenças, como a forma de definir o tipo das variáveis, que em C++ vem antes da variável, enquanto em Python funciona de outra maneira.
+
+Também percebi diferenças nas estruturas condicionais, como o fato de não utilizar `{ }` nos comandos `if`, `else` e `elif`, já que no Python utilizamos `:` depois da condição.
+
+A calculadora realmente não é um projeto de muita dificuldade, mas em breve quero adicionar mais operações a ela e tentar criar uma interface para deixá-la mais dinâmica, assim como fiz no meu projeto de [Validador de CPF](https://github.com/Stenio-Moraes/validador_de_cpf), onde desenvolvi uma estrutura utilizando HTML, CSS e JavaScript.
 
 ## Funcionalidades
 
-- Soma
-- Subtração
-- Divisão
-- Multiplicação
+- Soma.
+- Subtração.
+- Divisão.
+- Multiplicação.
 
 ## Tecnologias utilizadas
 
@@ -21,8 +27,7 @@ A ideia de fazer essa calculadora veio da necessidade de aprender a linguagem Py
 
 1. Clone este repositório.
 2. Entre na pasta do projeto.
-3. Instale as dependências, caso necessário.
-4. Execute o programa.
+3. Execute o programa com `python calculadora.py`.
 
 ## Estrutura do projeto
 
@@ -30,12 +35,12 @@ A ideia de fazer essa calculadora veio da necessidade de aprender a linguagem Py
 calculadora_python/
 ├── calculadora.py
 ├── README.md
-└── screenshots
+└── screenshots/
 ```
 
 ## Aprendizados
 
-Aprendir um pouco mais a utilizar if, else e elif, também aprendir a utilizar melhor das variaveis e principalmente melhorei meu pensamento logico.
+Aprendi um pouco mais a utilizar `if`, `else` e `elif`. Também aprendi a trabalhar melhor com variáveis e, principalmente, melhorei meu pensamento lógico.
 
 ## Autor
 
